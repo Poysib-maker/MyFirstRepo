@@ -1,0 +1,13 @@
+@{
+    ViewData["Title"] = "Загрузка изображения";
+}
+
+<h1>Загрузка изображения</h1>
+
+<form enctype="multipart/form-data" asp-controller="Home" asp-action="Upload" method="post">
+    <div class="form-group">
+        <label for="file">Выберите изображение:</label>
+        <input type="file" id="file" name="file" accept="image/*" required/>
+    </div>
+    <button type="submit" class="btn btn-primary">Загрузить</button>
+</form>

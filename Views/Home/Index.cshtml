@@ -1,0 +1,17 @@
+﻿@model IEnumerable<ImageGallery.Models.ImageMetadata>
+@{
+    ViewData["Title"] = "Home Page";
+}
+<h1>Галерея изображений</h1>
+
+<a asp-action="Upload">Загрузить изображение</a>
+
+<ul>
+    @foreach(ImageMetadata image in Model)
+    {
+        <li>
+            <img src="~/images/@image.Filename" alt="@image.Filename" style="max-width: 200px;" />
+            <p>Дата загрузки: @image.UploadDate</p>
+        </li>
+    }
+</ul>
